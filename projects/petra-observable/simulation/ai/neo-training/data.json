@@ -1,7 +1,0 @@
-{
-  "name": "Neo Training",
-  "description": "Explores villager queue priorities and updates its Q-table during controlled matches.",
-  "filename": "bot.js",
-  "constructor": "NeoBot",
-  "useShared": true
-}

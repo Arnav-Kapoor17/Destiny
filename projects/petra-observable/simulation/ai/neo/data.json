@@ -1,7 +1,0 @@
-{
-  "name": "Neo",
-  "description": "Petra-based AI with scouting, own-state recording, and a learned villager-priority policy.",
-  "filename": "bot.js",
-  "constructor": "NeoBot",
-  "useShared": true
-}

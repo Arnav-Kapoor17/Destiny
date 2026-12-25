@@ -1,7 +1,0 @@
-{
-  "name": "petra-observable",
-  "version": "0.2.7",
-  "label": "Petra Observable",
-  "description": "Adds Petra Observable and Neo for RTS scouting, own-state data, and economic pacing.",
-  "dependencies": ["0ad"]
-}
