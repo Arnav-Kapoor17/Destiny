@@ -55,7 +55,7 @@ def find_game():
 
 
 def game_arguments(game, opponent, map_name, seed, ai_seed):
-    return [
+    arguments = [
         str(game), "-mod=public", "-mod=petra-observable", "-unique-logs",
         f"-autostart=skirmishes/{map_name}", "-autostart-player=-1", "-autostart-nonvisual",
         "-autostart-visibility=hidden", "-autostart-disable-replay", "-autostart-victory=conquest",
@@ -64,6 +64,9 @@ def game_arguments(game, opponent, map_name, seed, ai_seed):
         "-autostart-civ=1:random", "-autostart-civ=2:random",
         f"-autostart-seed={seed}", f"-autostart-aiseed={ai_seed}",
     ]
+    if os.environ.get("DESTINY_PORTABLE_ROOT"):
+        arguments.append("-writableRoot")
+    return arguments
 
 
 def game_log(logs_dir, console_path, pid, started):

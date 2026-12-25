@@ -2,6 +2,10 @@
 
 Destiny adds Petra Observable and Neo to 0 A.D. Petra Observable records what it scouts. Neo also records its own economy and army and can use a Q-table to pace villager production.
 
+### Build a portable Windows ZIP
+
+With 0 A.D. 0.28.0 already installed on Windows, double-click **Build Destiny Windows Bundle.cmd** in this repository's extracted folder. If prompted, choose the installed game's `binaries\system\pyrogenesis.exe`. The packager creates a ZIP that opens the game with Destiny enabled. The bundle runs with sound disabled. See [the portable bundle guide](WINDOWS-BUNDLE.md) for launch and training instructions.
+
 Choose **Neo** or **Neo Training** in 0 A.D. 0.28.0. Petra Observable continues to support 0.27.0 and 0.28.0. To update, close 0 A.D. and copy the included `petra-observable` folder over the installed one so you keep any existing `neo_policy.json`. Keep the Python scripts and Windows launchers together in the project folder. The exporter reads earlier recordings with their original columns.
 
 When updating, run the new **Enable Destiny Auto Export.cmd** while 0 A.D. is closed. It updates the background watcher and prepares the opponent Q-tables from your saved matches before you reopen the game.

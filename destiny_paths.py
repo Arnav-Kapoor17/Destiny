@@ -5,6 +5,11 @@ from pathlib import Path
 
 
 def data_paths():
+    portable_root = os.environ.get("DESTINY_PORTABLE_ROOT")
+    if portable_root:
+        binaries = Path(portable_root) / "binaries"
+        return binaries / "logs" / "mainlog.html", binaries / "data"
+
     if os.name == "nt":
         import winreg
 
