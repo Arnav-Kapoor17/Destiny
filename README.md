@@ -2,17 +2,20 @@
 
 Destiny adds Petra Observable and Neo to 0 A.D. Petra Observable records what it scouts. Neo also records its own economy and army and can use a Q-table to pace villager production.
 
+- [Mid Evaluation Report (PDF)](Mid%20Evaluation%20Report.pdf)
+- [Destiny mod source](projects/petra-observable)
+
 ### Build a portable Windows ZIP
 
 With 0 A.D. 0.28.0 already installed on Windows, double-click **Build Destiny Windows Bundle.cmd** in this repository's extracted folder. If prompted, choose the installed game's `binaries\system\pyrogenesis.exe`. The packager creates a ZIP that opens the game with Destiny enabled. The bundle runs with sound disabled. See [the portable bundle guide](WINDOWS-BUNDLE.md) for launch and training instructions.
 
-Choose **Neo** or **Neo Training** in 0 A.D. 0.28.0. Petra Observable continues to support 0.27.0 and 0.28.0. To update, close 0 A.D. and copy the included `petra-observable` folder over the installed one so you keep any existing `neo_policy.json`. Keep the Python scripts and Windows launchers together in the project folder. The exporter reads earlier recordings with their original columns.
+Choose **Neo** or **Neo Training** in 0 A.D. 0.28.0. Petra Observable continues to support 0.27.0 and 0.28.0. To update, close 0 A.D. and copy `projects/petra-observable` over the installed mod folder so you keep any existing `neo_policy.json`. Keep the Python scripts and Windows launchers together in the repository root. The exporter reads earlier recordings with their original columns.
 
 When updating, run the new **Enable Destiny Auto Export.cmd** while 0 A.D. is closed. It updates the background watcher and prepares the opponent Q-tables from your saved matches before you reopen the game.
 
 ## Set up automatic exports on Windows
 
-1. Copy the whole `petra-observable` folder into `Documents\My Games\0ad\mods`. Check that `mod.json` is directly inside the copied folder.
+1. Copy the `petra-observable` folder from `projects` into `Documents\My Games\0ad\mods`. Check that `mod.json` is directly inside the copied folder.
 2. Double-click **Enable Destiny Auto Export.cmd** in the project folder. It starts the watcher for your Windows account and sets it to start again when you sign in. It uses your existing Python installation.
 3. In 0 A.D., open **Settings → Mod Selection**, enable **Petra Observable**, then choose **Save and Restart**.
 4. Start a skirmish. Keep **Reveal Map** off. Select **Neo Training** against a controlled opponent to collect Q-learning data, or select **Neo** to play with the current policy.

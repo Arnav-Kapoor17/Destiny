@@ -104,7 +104,7 @@ def build(game, output):
                     "Destiny/binaries/data/mods/public/public.zip",
                     "Destiny/binaries/data/mods/public/simulation/helpers/InitGame.js")):
                 raise ValueError("The installation is missing the public game data")
-            add_directory(bundle, project / "petra-observable", root / "binaries/data/mods/petra-observable", scratch)
+            add_directory(bundle, project / "projects/petra-observable", root / "binaries/data/mods/petra-observable", scratch)
 
             for folder, destination in ((binaries.parent, root), (data, root / "binaries/data")):
                 for path in sorted(folder.iterdir()):
