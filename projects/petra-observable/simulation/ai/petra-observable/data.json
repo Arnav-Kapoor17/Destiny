@@ -1,0 +1,8 @@
+{
+  "name": "Petra Observable",
+  "description": "Plays as Petra and records opponent sightings using this player's line of sight.",
+  "moduleName": "PETRA_OBSERVABLE",
+  "filename": "modules/bot.js",
+  "constructor": "Bot",
+  "useShared": true
+}
